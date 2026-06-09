@@ -1,0 +1,21 @@
+# Почтовик — зависимости
+# pip install -r requirements.txt
+
+# Почта
+imap-tools==1.9.0
+
+# Переменные окружения
+python-dotenv==1.0.0
+
+# PDF
+pdfplumber==0.11.0
+
+# LLM
+gigachat==0.1.39
+
+# Дашборд
+streamlit==1.35.0
+pandas==2.2.0
+
+# HTTP (для Bitrix24)
+requests==2.31.0
